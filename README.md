@@ -1,6 +1,6 @@
 ### Sherry Young · 示禾一
 
-**PPE Undergraduate @ Wuhan University (Hongyi Honor College, '25)**  
+**PPE Undergraduate @ Wuhan University (Hongyi Honor College, 2025)**  
 Working at the intersection of **behavioral economics, empirical social science, Chinese humanities writing, and AI agent workflows**.
 
 > *Digital intelligence may exceed humans at many tasks — I care about building tools that sharpen, rather than flatten, the voice and agency of concrete human thinkers.*
