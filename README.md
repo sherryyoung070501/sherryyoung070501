@@ -24,9 +24,11 @@ Working at the intersection of **behavioral economics, empirical social science,
 
 #### Elsewhere
 
-- **WeChat Official Account（微信公众号）**：`示禾一Sherry` — 个人随笔、概念思辨与人文 × AI 写作思考（Long-form essays, conceptual critiques, and humanities × AI notes）.
-- **Location**：Wuhan, China（珞珈山 · 八一路 299 号）
+- **WeChat Official Account（微信公众号）**：`示禾一Sherry` - 记读书、记成长，记那些无法被量化的瞬间。(Essays on books, growing up, and whatever refuses to be quantified.)
+- **Bilibili（哔哩哔哩）**: `示禾一Sherry` - 聊写作、聊大学，聊那些不按模板落笔的念头。(Videos on writing, university life, and thinking beyond the rubric.)
+- **Location**：Wuhan, China（八一路 299 号，武汉大学珞珈山）
 
 ---
 
-<sub>"Only on the road can one shed narrow bounds and obsessions, keeping every choice, inquiry, and imagining alive." · 只有走在路上，才能让所有的选择与探寻生气勃勃。</sub>
+<sub>"Only on the road can we break free from our confines and shed our fixations, letting every choice and quest, every conjecture and flight of imagination brim with life." </sub>
+<sub>“只有走在路上，才能摆脱局限、摆脱执着，让所有的选择、探寻、猜测、想象都生气勃勃。”</sub>
