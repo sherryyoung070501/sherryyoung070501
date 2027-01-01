@@ -24,7 +24,13 @@ Working at the intersection of **behavioral economics, empirical social science,
 
 #### Elsewhere
 
-- **WeChat Official Account（微信公众号）**：`示禾一Sherry` - 记录读书与成长，以及那些无法被量化的瞬间。(Essays on books, growing up, and whatever refuses to be quantified.)
+- **WeChat Official Account**（微信公众号）：[示禾一Sherry](https://mp.weixin.qq.com/s/ehz3tidJlaaUqNXEe-kMYw) — 时时审视、时时回望，分享生命感知、挖掘内心秩序。(Ever examining, ever looking back — sharing perceptions of life and uncovering an inner order.)
+
+  <details>
+  <summary>扫码直达公众号主页（WeChat QR Code）</summary>
+  <br />
+  <img src="./wechat-qr.jpg" width="180" alt="示禾一Sherry 微信公众号二维码" />
+  </details>
 - **Location**：Luojia Hill, Wuhan University, No.299 Bayi Road, Wuchang District, Wuhan, China（中国武汉，武昌区八一路299号，武汉大学珞珈山）
 
 ---
