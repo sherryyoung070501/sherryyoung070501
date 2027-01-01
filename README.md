@@ -35,7 +35,7 @@ Working at the intersection of **behavioral economics, empirical social science,
 
 ---
 
-#### Creed
+#### Personal Creed
 
 - "Only on the road can we break free from our confines and shed our fixations, letting every choice and quest, every conjecture and flight of imagination brim with life."
 - 只有走在路上，才能摆脱局限、摆脱执着，让所有的选择、探寻、猜测、想象都生气勃勃。
