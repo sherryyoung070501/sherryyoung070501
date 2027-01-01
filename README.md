@@ -25,10 +25,9 @@ Working at the intersection of **behavioral economics, empirical social science,
 #### Elsewhere
 
 - **WeChat Official Account（微信公众号）**：`示禾一Sherry` - 记录读书与成长，以及那些无法被量化的瞬间。(Essays on books, growing up, and whatever refuses to be quantified.)
-- **Bilibili（哔哩哔哩）**: `示禾一Sherry` - 漫谈写作与思考，还有那些不按模板落笔的念头。(Videos on writing, thoughts, and ideas beyond the rubric.)
 - **Location**：Luojia Hill, Wuhan University, No.299 Bayi Road, Wuchang District, Wuhan, China（中国武汉，武昌区八一路299号，武汉大学珞珈山）
 
 ---
 
-<sub>"Only on the road can we break free from our confines and shed our fixations, letting every choice and quest, every conjecture and flight of imagination brim with life." </sub>
-<sub>——只有走在路上，才能摆脱局限、摆脱执着，让所有的选择、探寻、猜测、想象都生气勃勃。</sub>
+- "Only on the road can we break free from our confines and shed our fixations, letting every choice and quest, every conjecture and flight of imagination brim with life."
+- 只有走在路上，才能摆脱局限、摆脱执着，让所有的选择、探寻、猜测、想象都生气勃勃。
